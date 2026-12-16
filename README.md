@@ -5,12 +5,12 @@
 ## About Me
 
 - 🔭 I’m a Full Stack Developer specializing in Next.js, TypeScript, and MERN stack
-- 🌱 I’m learning _DevOps, and I’m a \*\*curious learner_ always exploring new technologies
+- 🌱 I’m learning _DevOps_, and I’m a **curious learner** always exploring new technologies
 - 🎓 I’m working as SDE 2 @ Epsilon
 - 💬 Feel free to ask me about _Next.js, TypeScript, MERN stack_
 - 🚀 I enjoy _working on challenging projects_ and _collaborating with others_ to solve problems
 - 📈 I’m passionate about _staying updated with industry trends_ and continuously _improving my skills_
-- 📫 Reach out to me via _[Email](mailto:naharsingh7.com)_
+- 📫 Reach out to me via _[Email](mailto:naharsingh7@outlook.com)_
 
 <!-- Stats and Trophy -->
 
@@ -22,10 +22,10 @@
       <td width="50%" align="center">
         <img src="https://github-readme-stats.vercel.app/api?username=nahars001&theme=dark&show_icons=true&count_private=true" alt="Nahar's GitHub Stats" />
         <br><br>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=nahars001&theme=dark" alt="Nahar's Streak Stats" />
+        <img src="https://streak-stats.demolab.com/?user=nahars001&theme=dark" alt="Nahar's Streak Stats" />
       </td>
       <td width="50%" align="center">
-        <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=nahars001&theme=dark&langs_count=10" alt="Top Languages" />
+        <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=nahars001&theme=dark&langs_count=10" alt="Top Languages" />
       </td>
     </tr>
   </table>
