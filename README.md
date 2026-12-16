@@ -98,9 +98,7 @@
 <!--profile visit count-->
 <div align="center">
   
-[![](https://visitcount.itsvg.in/api?id=nahars001&icon=3&color=6)](https://visitcount.itsvg.in)
+![Profile views](https://komarev.com/ghpvc/?username=nahars001&color=blueviolet&style=flat)
   
 </div>
-<a href="https://github.com/vibrantfix#gh-dark-mode-only">
-  <img src="https://capsule-render.vercel.app/api?section=footer&type=waving&color=0:243694,50:264778,100:427786" alt="Header" width="100%" align="left"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?section=footer&type=waving&color=0:243694,50:264778,100:427786" alt="Footer" width="100%"/>
